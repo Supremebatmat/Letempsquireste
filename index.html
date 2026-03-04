@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Le Temps Qui Reste — un site d'auteur poétique pour écrire, publier et partager des textes qui marquent le temps."
+    />
+    <title>Le Temps Qui Reste — Auteur</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#">Le Temps Qui Reste</a>
+      <nav>
+        <a href="#livres">Livres</a>
+        <a href="#apropos">À propos</a>
+        <a href="#newsletter">Newsletter</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <p class="eyebrow">Site d'auteur</p>
+        <h1>Des mots qui suspendent le temps.</h1>
+        <p class="lead">
+          J'écris pour celles et ceux qui cherchent une phrase à garder, une émotion à relire,
+          un souffle pour continuer.
+        </p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="#livres">Découvrir les livres</a>
+          <a class="btn btn-ghost" href="#newsletter">Recevoir un extrait</a>
+        </div>
+      </section>
+
+      <section id="livres" class="panel books">
+        <h2>Dernières parutions</h2>
+        <div class="cards">
+          <article class="card">
+            <p class="meta">Roman poétique</p>
+            <h3>Le Temps Qui Reste</h3>
+            <p>
+              Un récit intime sur les secondes qui nous façonnent et les silences qui nous
+              révèlent.
+            </p>
+          </article>
+          <article class="card">
+            <p class="meta">Journal</p>
+            <h3>Les Jours Infinis</h3>
+            <p>Fragments d'instants, lettres à l'aube, et promesses que l'on tient à soi-même.</p>
+          </article>
+          <article class="card">
+            <p class="meta">Essai littéraire</p>
+            <h3>Écrire contre l'oubli</h3>
+            <p>
+              Une traversée de la mémoire, de la création, et de ce qui reste quand tout passe.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section id="apropos" class="panel about">
+        <h2>À propos</h2>
+        <p>
+          Auteur francophone, j'explore les thèmes du temps, de la transmission et des liens
+          invisibles entre les êtres. Mes textes mêlent lyrisme et clarté pour toucher le lecteur
+          au plus juste.
+        </p>
+      </section>
+
+      <section id="newsletter" class="panel newsletter">
+        <h2>Recevoir une page inédite chaque mois</h2>
+        <form class="newsletter-form" action="#" method="post">
+          <label for="email" class="sr-only">Votre adresse email</label>
+          <input id="email" type="email" placeholder="vous@email.com" required />
+          <button type="submit">Je m'inscris</button>
+        </form>
+      </section>
+    </main>
+
+    <footer>
+      <p>© <span id="year"></span> Le Temps Qui Reste — Tous droits réservés.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
